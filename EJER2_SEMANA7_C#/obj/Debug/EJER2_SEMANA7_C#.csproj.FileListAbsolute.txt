@@ -1,0 +1,7 @@
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\bin\Debug\EJER2_SEMANA7_C#.exe.config
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\bin\Debug\EJER2_SEMANA7_C#.exe
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\bin\Debug\EJER2_SEMANA7_C#.pdb
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\obj\Debug\EJER2_SEMANA7_C#.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\obj\Debug\EJER2_SEMANA7_C#.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\obj\Debug\EJER2_SEMANA7_C#.exe
+C:\Users\UPN\Desktop\semana_7\EJER2_SEMANA7_C#\obj\Debug\EJER2_SEMANA7_C#.pdb
